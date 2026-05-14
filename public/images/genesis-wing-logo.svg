@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" role="img" aria-labelledby="title">
+  <title id="title">Genesis logo</title>
+  <g fill="none" stroke="#d8bf7a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M204 42h12l25 18-31 20-31-20 25-18z" />
+    <path d="M179 60C132 34 77 28 20 35c43 20 82 42 128 66 14 7 30 3 62-21" />
+    <path d="M241 60c47-26 102-32 159-25-43 20-82 42-128 66-14 7-30 3-62-21" />
+    <path d="M42 46c40 7 74 22 112 41" />
+    <path d="M378 46c-40 7-74 22-112 41" />
+  </g>
+  <text x="210" y="132" text-anchor="middle" fill="#d8bf7a" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="8">
+    GENESIS
+  </text>
+</svg>
